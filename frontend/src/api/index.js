@@ -1,7 +1,7 @@
 import axios from "axios"
 
 const mainUrl = axios.create({
-    baseURL: "http://localhost:8000"
+    baseURL: process.env.REACT_APP_API_URL || "http://localhost:8000"
 })
 
 mainUrl.interceptors.request.use((req) => {
