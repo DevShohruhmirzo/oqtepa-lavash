@@ -9,7 +9,7 @@ config()
 app.use(express.json())
 app.use(cors())
 
-connect(process.env.MONGODB_URL)
+connect(process.env.MONGODB_URL, { dbName: process.env.DB_NAME || "oqtepa_lavash" })
     .then(()=> console.log("MongoDB is connected"))
     .catch(()=> console.log("MongoDB is not connected"))
 
