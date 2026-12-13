@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+}
+
+
+.container {
+  width: 1550px;
+  margin: auto;
+}
+.container1 {
+  width: 1550px;
+  margin: auto;
+}
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+@media screen and (max-width: 1280px) {
+  .container {
+      width: 96%;
+  }
+  .container1 {
+      width: 80%;
+  }
+}
+
+
+
+
+
+
+
+

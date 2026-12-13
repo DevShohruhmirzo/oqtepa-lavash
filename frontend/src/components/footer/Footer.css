@@ -1,0 +1,93 @@
+.footer{
+    height: 282px;
+}
+.footer__top{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.footer__top-static{
+width: 280px;
+height: 78px;
+}
+.footer__top-right{
+width: 400px;
+height: 78px;
+}
+.this__btn{
+    width: 130px;
+    height: 32px;
+    margin: 4px 0px 0px 8px;
+    font-weight: bold;
+    color: #9F9F9F;
+    font-size: 18px;
+    border: none;
+    background: none;
+}
+.three{
+    width: 192px;
+    height: 30px;
+    margin: 5px 0px 0px 5px;
+    font-weight: bold;
+    color: #9F9F9F;
+    font-size: 18px;
+    border: none;
+    background: none;
+
+}
+.footer__bottom{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer__bottom__left{
+    width: 250px;
+    height: 50px;
+    font-weight: bold;
+    color: #9F9F9F;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer__bottom__right{
+    width: 250px;
+    height: 50px;
+    font-weight: bold;
+    color: #9F9F9F;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 900px) {
+    .footer{
+       display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
