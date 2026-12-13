@@ -19,7 +19,7 @@ function Banner() {
   
   const memoFilter = useMemo(() => {
     return filterData(datav)
-  }, [category])
+  }, [category, datav])
 
   const memoCategory = useMemo(() => {
     let categories = []
@@ -37,8 +37,9 @@ function Banner() {
   useEffect(() => {
     axios.get("/products")
       .then(res => {
-        console.log(res.data)
-        setDatav(res.data.innerData)
+        const items = res.data.innerData || []
+        setDatav(items)
+        if (items.length) setCategory(prev => prev || items[0].category)
       })
       .catch(err => console.log(err))
   }, [])
