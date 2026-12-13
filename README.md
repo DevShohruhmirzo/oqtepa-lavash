@@ -2,6 +2,10 @@
 
 Full stack fast-food website inspired by Oqtepa Lavash: React + Redux frontend and a Node.js / Express / MongoDB REST API with JWT auth and image upload.
 
+🔗 **Live demo:** [oqtepa-lavash-kappa.vercel.app](https://oqtepa-lavash-kappa.vercel.app)  
+⚙️ **API:** [oqtepa-lavash-api.onrender.com](https://oqtepa-lavash-api.onrender.com) _(free Render instance — the first request may take ~50 s to wake up)_
+
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 ## ✨ Features
